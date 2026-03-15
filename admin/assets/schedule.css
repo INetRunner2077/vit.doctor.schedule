@@ -1,0 +1,192 @@
+/* Расписание врача — админка Bitrix */
+.vds-schedule {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.5;
+    color: #333 !important;
+    max-width: 680px;
+    padding: 16px !important;
+    background: #fff !important;
+    border: 1px solid #e0e4e8 !important;
+    border-radius: 6px !important;
+}
+
+.vds-schedule__header {
+    margin-bottom: 20px;
+}
+
+.vds-schedule__title {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.vds-schedule__desc {
+    margin: 0;
+    font-size: 13px;
+    color: #666;
+}
+
+.vds-schedule__doctor-row {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.vds-schedule__doctor-row label {
+    font-weight: 500;
+    font-size: 14px;
+    color: #333;
+}
+
+.vds-schedule__doctor-select {
+    min-width: 200px !important;
+    padding: 0px 12px !important;
+    border: 1px solid #c6cdd3 !important;
+    border-radius: 4px !important;
+    font-size: 14px !important;
+    font-family: inherit;
+    color: #333 !important;
+    background: #fff !important;
+}
+
+.vds-schedule__doctor-select:focus {
+    outline: none;
+    border-color: #2fc6f6;
+}
+
+.vds-schedule__table-wrap {
+    background: #fff;
+    border: 1px solid #e0e4e8;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.vds-schedule__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.vds-schedule__table th,
+.vds-schedule__table td {
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid #eef2f4;
+}
+
+.vds-schedule__table th {
+    background: #f5f7f8;
+    font-weight: 600;
+    font-size: 13px;
+    color: #333;
+}
+
+.vds-schedule__table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.vds-schedule__table tbody tr:hover td {
+    background: #fafbfc;
+}
+
+.vds-schedule__day-name {
+    font-weight: 500;
+}
+
+.vds-schedule__work-day {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.vds-schedule__time-start,
+.vds-schedule__time-end,
+.vds-schedule__duration {
+    padding: 6px 10px !important;
+    border: 1px solid #c6cdd3 !important;
+    border-radius: 4px !important;
+    font-size: 14px !important;
+    font-family: inherit;
+    width: 90px !important;
+    color: #333 !important;
+    background: #fff !important;
+}
+
+.vds-schedule__duration {
+    width: 65px;
+}
+
+.vds-schedule__time-start:focus,
+.vds-schedule__time-end:focus,
+.vds-schedule__duration:focus {
+    outline: none;
+    border-color: #2fc6f6;
+}
+
+.vds-schedule__actions {
+    display: flex !important;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.vds-schedule .vds-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 18px !important;
+    border-radius: 4px !important;
+    font-size: 14px !important;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    border: none !important;
+    transition: background 0.15s;
+}
+
+.vds-schedule .vds-btn--primary {
+    background: #2fc6f6 !important;
+    color: #fff !important;
+}
+
+.vds-schedule .vds-btn--primary:hover:not(:disabled) {
+    background: #2ab8e6 !important;
+}
+
+.vds-schedule .vds-btn--secondary {
+    background: #e0e4e8 !important;
+    color: #333 !important;
+}
+
+.vds-schedule .vds-btn--secondary:hover:not(:disabled) {
+    background: #d0d6dc !important;
+}
+
+.vds-schedule .vds-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.vds-schedule__message {
+    margin-top: 16px;
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.vds-schedule__message--success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.vds-schedule__message--error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.vds-schedule__message--info {
+    background: #d1ecf1;
+    color: #0c5460;
+}
